@@ -1,0 +1,5 @@
+kafka-python>=2.2,<3
+pyspark==3.5.3
+streamlit>=1.37,<2
+pymysql
+python-dotenv

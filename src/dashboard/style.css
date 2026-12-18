@@ -1,0 +1,150 @@
+
+/* DATAOPTIMA ENTERPRISE THEME */
+
+.stApp {
+    background-color: #0B1120;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1600px;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #111C30;
+    border-right: 1px solid #26364E;
+}
+
+[data-testid="stSidebar"] h1 {
+    color: #38BDF8;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+[data-testid="stSidebar"] label {
+    font-size: 15px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 8px;
+}
+
+/* Financial KPI cards */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #162237,
+        #111C30
+    );
+    border: 1px solid #26364E;
+    border-radius: 14px;
+    padding: 20px;
+    min-height: 115px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #94A3B8;
+}
+
+[data-testid="stMetricValue"] {
+    color: #F8FAFC;
+    font-weight: 700;
+}
+
+/* Headings */
+
+h1 {
+    color: #F8FAFC;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+h2, h3 {
+    color: #E2E8F0;
+    font-weight: 600;
+}
+
+/* Buttons */
+
+.stButton button,
+.stDownloadButton button {
+    background-color: #162237;
+    color: #E2E8F0;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.stButton button:hover,
+.stDownloadButton button:hover {
+    background-color: #1D4ED8;
+    color: white;
+    border-color: #38BDF8;
+}
+
+/* Tables */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #26364E;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Charts */
+
+[data-testid="stPlotlyChart"] {
+    background-color: #111C30;
+    border: 1px solid #26364E;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+/* Separators */
+
+hr {
+    border-color: #26364E;
+}
+
+/* Captions */
+
+[data-testid="stCaptionContainer"] {
+    color: #94A3B8;
+}
+
+/* KPI readability improvements */
+
+[data-testid="stMetric"] {
+    padding: 14px;
+    min-height: 110px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: clamp(18px, 2vw, 30px);
+    font-weight: 700;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
+
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p {
+    font-size: 13px;
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
+
+[data-testid="stMetricValue"] > div {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+}
+
+.block-container {
+    padding-top: 4rem;
+}

@@ -1,0 +1,33 @@
+
+services:
+
+  airflow:
+    image: apache/airflow:2.10.5
+    container_name: dataoptima-airflow
+
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/metadata/airflow.db
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__PARALLELISM: "1"
+      AIRFLOW__CORE__MAX_ACTIVE_TASKS_PER_DAG: "1"
+      AIRFLOW__CORE__MAX_ACTIVE_RUNS_PER_DAG: "1"
+      AIRFLOW__WEBSERVER__WORKERS: "1"
+      AIRFLOW__SCHEDULER__PARSING_PROCESSES: "1"
+
+    volumes:
+      - ./bridge:/opt/airflow/bridge
+      - ./dags:/opt/airflow/dags
+      - ./logs:/opt/airflow/logs
+      - ./plugins:/opt/airflow/plugins
+      - airflow-metadata:/opt/airflow/metadata
+
+    ports:
+      - "127.0.0.1:8080:8080"
+
+    command: standalone
+
+    restart: "no"
+
+volumes:
+  airflow-metadata:

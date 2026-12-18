@@ -1,0 +1,61 @@
+.venv/
+.venv311/
+.venv-1/
+.env
+__pycache__/
+*.pyc
+logs/
+data/
+.ipynb_checkpoints/
+airflow/bridge/
+*.zip
+
+# Virtual environments
+.venv/
+.venv-1/
+.venv311/
+venv/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration
+.vscode/
+.streamlit/secrets.toml
+
+# Runtime data and logs
+data/
+logs/
+airflow/bridge/
+airflow_home/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives and backups
+*.zip
+*.backup.py
+*.backup.yml
+*_before_kafka.py
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Additional backup files
+*.backup
+*_backup.py
+
